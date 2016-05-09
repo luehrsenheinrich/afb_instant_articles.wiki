@@ -1,0 +1,1 @@
+The [allfacebook instant articles plugin for WordPress](https://wordpress.org/plugins/allfacebook-instant-articles/) is made possible by [allfacebook.de](http://www.allfacebook.de), [Luehrsen // Heinrich](http://www.luehrsen-heinrich.de) and many [awesome contributors](https://github.com/luehrsenheinrich/afb_instant_articles/graphs/contributors). 
