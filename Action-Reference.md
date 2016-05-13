@@ -1,5 +1,7 @@
 This is a list of action hooks available in the AFB Instant Articles Plugin.
 
+For more information regarding filters and action hooks, see [Plugin API @ Wordpress Codex](https://codex.wordpress.org/Plugin_API)
+
 ***
 
 ### afbia_article_header
