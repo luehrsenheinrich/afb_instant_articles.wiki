@@ -7,5 +7,5 @@ Instant Articles is a new technology by Facebook that will load your webpage con
 * Extend the plugin
 
 ## Developer Documentation
-* WordPress Action Hooks
-* WordPress Filters
+* [[Action Reference|Action-Reference]]
+* Filter Reference
