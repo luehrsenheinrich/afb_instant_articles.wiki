@@ -40,3 +40,33 @@ You can use `afbia_content` to replace the main article text or modify it.
 **Usage:**
 
     <?php add_filter( 'afbia_content', 'your_function_name' ); ?>
+
+***
+
+### afbia_author
+
+This filter is used to filter the content of the `address` element after it is set with the default content (= author).
+
+You can use `afbia_author` to replace the author or modify it.
+
+**Parameters:** 
+* $author
+* $post_id
+
+**Usage:**
+
+    <?php add_filter( 'afbia_author', 'your_function_name' ); ?>
+
+### afbia_author_role
+
+This filter is used to filter the title attriute of the `address` element after it is set with the default content.
+
+You can use `afbia_author_role` to replace the author role or modify it.
+
+**Parameters:** 
+* $author_role
+* $post_id
+
+**Usage:**
+
+    <?php add_filter( 'afbia_author_role', 'your_function_name' ); ?>
