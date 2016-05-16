@@ -57,6 +57,8 @@ You can use `afbia_author` to replace the author or modify it.
 
     <?php add_filter( 'afbia_author', 'your_function_name' ); ?>
 
+***
+
 ### afbia_author_role
 
 This filter is used to filter the title attriute of the `address` element after it is set with the default content.
