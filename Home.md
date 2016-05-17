@@ -5,7 +5,7 @@ Instant Articles is a new technology by Facebook that will load your webpage con
 If you wanna learn more about Instant Articles, [visit the Facebook Page](https://instantarticles.fb.com/) on that topic.
 
 ## How to
-* Install the plugin
+* [[Install the plugin|Install-the-plugin]]
 * Extend the plugin
 
 ## Developer Documentation
